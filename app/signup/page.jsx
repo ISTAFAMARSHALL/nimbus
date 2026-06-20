@@ -92,7 +92,7 @@ export default function SignupPage() {
       <div style={{ width: "100%", maxWidth: 420 }}>
         {/* Logo */}
         <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: "-5rem", justifyContent: "center" }}>
-          <Image src="/logo.png" width={1024} height={1024} alt="Nimbus TV" loading="eager" priority style={{ height: 300, width: "auto" }} />
+          <Image src="/logo.png" width={1024} height={1024} alt="Nimbus TV" loading="eager" priority style={{ height: 100, width: "auto" }} />
         </div>
 
         <div style={S.card}>

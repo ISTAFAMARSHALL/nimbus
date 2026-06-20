@@ -214,7 +214,7 @@ export default function PlanSelectionPage() {
       {/* NAV — always fully active */}
       <nav style={{ display: "flex", justifyContent: "space-between", alignItems: "center", height: 80, padding: "0 1rem", borderBottom: "1px solid rgba(255,255,255,0.06)", background: "rgba(10,10,15,0.95)", position: "sticky", top: 0, zIndex: 100, backdropFilter: "blur(10px)" }}>
         <div className="nav-logo-wrap" style={{ color: "#9ca3af", fontSize: 14, textDecoration: "none" }}>
-          <Image src="/logo.png" width={1024} height={1024} alt="Nimbus TV" loading="eager" priority style={{ height: 250, width: "auto" }} />
+          <Image src="/logo.png" width={1024} height={1024} alt="Nimbus TV" loading="eager" priority style={{ height: 100, width: "auto" }} />
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
           <span style={{ fontSize: 16, color: "#6b7280" }}>{user.email}</span>

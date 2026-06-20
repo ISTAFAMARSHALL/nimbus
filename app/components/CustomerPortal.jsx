@@ -116,7 +116,7 @@ function LoginScreen({ onLogin }) {
       `}</style>
       <div style={{ width: "100%", maxWidth: 420 }}>
         <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: "-4rem", justifyContent: "center" }}>
-          <Image src="/logo.png" width={1024} height={1024} alt="Nimbus TV" loading="eager" priority style={{ height: 300, width: "auto" }} />
+          <Image src="/logo.png" width={1024} height={1024} alt="Nimbus TV" loading="eager" priority style={{ height: 100, width: "auto" }} />
         </div>
         <div style={{ ...S.card, padding: "2.25rem" }}>
           <h1 style={{ fontFamily: "'DM Serif Display',serif", fontSize: 24, color: "#fff", marginBottom: 6 }}>Welcome back</h1>
@@ -285,7 +285,7 @@ function Dashboard({ user, subscriptions, pendingOrders = [], activatingOrder = 
       {/* NAV — always fully active */}
       <nav style={{ display: "flex", justifyContent: "space-between", alignItems: "center", height: 80, padding: "0 1rem", borderBottom: "1px solid rgba(255,255,255,0.06)", background: "rgba(10,10,15,0.95)", position: "sticky", top: 0, zIndex: 100, backdropFilter: "blur(10px)" }}>
         <div className="nav-logo-wrap" style={{ color: "#9ca3af", fontSize: 14, textDecoration: "none" }}>
-          <Image src="/logo.png" width={1024} height={1024} alt="Nimbus TV" loading="eager" priority style={{ height: 250, width: "auto" }} />
+          <Image src="/logo.png" width={1024} height={1024} alt="Nimbus TV" loading="eager" priority style={{ height: 100, width: "auto" }} />
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: "1.5rem" }}>
           <span style={{ fontSize: 13, color: "#6b7280" }}>{user?.email}</span>
